@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2024-12-31 01:55+0000\n"
+"POT-Creation-Date: 2026-09-16 10:29+0000\n"
 "PO-Revision-Date: 2023-07-05 17:15-0300\n"
 "Last-Translator: Luiz Fernando Ranghetti <elchevive@opensuse.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -17,41 +17,97 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 22.12.3\n"
 
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Luiz Fernando Ranghetti"
-
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "elchevive@opensuse.org"
-
-#: src/contentswindow.cpp:51
+#: src/contentswindow.cpp:124
 #, kde-format
 msgid "Wayland to X Recording bridge"
 msgstr "Wayland para ponte de gravação X"
 
-#: src/main.cpp:44
+#: src/main.cpp:45 src/xwaylandvideobridge.cpp:131
+#: src/xwaylandvideobridge.cpp:133
 #, kde-format
 msgid "Xwayland Video Bridge"
 msgstr "Ponte de vídeo Xwayland"
 
-#: src/main.cpp:44
+#: src/main.cpp:47 src/xwaylandvideobridge.cpp:134
 #, kde-format
 msgid "Offer XDG Desktop Portals screencast streams to X11 apps"
 msgstr ""
 "Oferece fluxos de screencast do XDG Desktop Portals para aplicativos X11"
 
-#: src/main.cpp:45
+#: src/main.cpp:49
 #, kde-format
 msgid "(C) 2022 Aleix Pol Gonzalez"
 msgstr "(C) 2022 Aleix Pol Gonzalez"
 
-#: src/main.cpp:47 src/main.cpp:48
+#: src/main.cpp:50 src/main.cpp:51 src/main.cpp:52
 #, kde-format
 msgid "Author"
 msgstr "Autor"
 
-#~ msgid "Quit"
-#~ msgstr "Sair"
+#: src/main.cpp:60
+#, kde-format
+msgctxt "@info:shell"
+msgid "Start without a notification"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:77
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Share - Monitor"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:79
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Share - Window"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:81
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Share - Virtual"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:83
+#, kde-format
+msgctxt "@title:window"
+msgid "Screen Share"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:141
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Bridge"
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:145
+#, kde-format
+msgid "Quit"
+msgstr "Sair"
+
+#: src/xwaylandvideobridge.cpp:161
+#, fuzzy, kde-format
+#| msgid "Xwayland Video Bridge"
+msgctxt "@title"
+msgid "Xwayland Video Bridge is running"
+msgstr "Ponte de vídeo Xwayland"
+
+#: src/xwaylandvideobridge.cpp:162
+#, kde-format
+msgctxt "@info"
+msgid "Use the system tray icon to reset or quit it."
+msgstr ""
+
+#: src/xwaylandvideobridge.cpp:453
+#, kde-format
+msgctxt "@info"
+msgid "Start the video bridge on login so X11 apps can share Wayland windows"
+msgstr ""
+
+#~ msgctxt "NAME OF TRANSLATORS"
+#~ msgid "Your names"
+#~ msgstr "Luiz Fernando Ranghetti"
+
+#~ msgctxt "EMAIL OF TRANSLATORS"
+#~ msgid "Your emails"
+#~ msgstr "elchevive@opensuse.org"
