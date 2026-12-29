@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the xwaylandvideobridge package.
 #
-# Freek de Kruijf <freekdekruijf@kde.nl>, 2023.
+# SPDX-FileCopyrightText: 2023, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2023-04-06 10:40+0200\n"
+"PO-Revision-Date: 2026-12-28 11:49+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -48,37 +48,37 @@ msgstr "Auteur"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "Start zonder een melding"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "Scherm delen - monitor"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "Scherm delen - venster"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "Scherm delen - virtueel"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "Scherm delen"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "Bridge resetten"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
@@ -86,23 +86,24 @@ msgid "Quit"
 msgstr "Afsluiten"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Xwayland video-bridge"
+msgstr "Xwayland video-bridge is actief"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
-msgstr ""
+msgstr "Gebruik het systeemvakpictogram om te resetten of het af te sluiten."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
+"Start de video-bridge bij aanmelden zodat X11-toepassingen Wayland-venster "
+"kunnen delen"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

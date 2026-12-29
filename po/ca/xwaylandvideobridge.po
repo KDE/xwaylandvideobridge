@@ -1,16 +1,16 @@
 # Translation of xwaylandvideobridge.po to Catalan
-# Copyright (C) 2023 This_file_is_part_of_KDE
+# Copyright (C) 2023-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 # or the same license as the source of its messages in English.
 #
-# Josep M. Ferrer <txemaq@gmail.com>, 2023.
+# SPDX-FileCopyrightText: 2023, 2026 Josep M. Ferrer <txemaq@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2023-04-06 17:22+0100\n"
+"PO-Revision-Date: 2026-12-28 09:32+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -52,37 +52,37 @@ msgstr "Autor"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "Inicia sense cap notificació"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "Compartició de pantalla - Monitor"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "Compartició de pantalla - Finestra"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "Compartició de pantalla - Virtual"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "Compartició de pantalla"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "Reinicia el pont"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
@@ -90,23 +90,25 @@ msgid "Quit"
 msgstr "Surt"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Pont de vídeo de l'Xwayland"
+msgstr "S'està executant el pont de vídeo de l'Xwayland"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
 msgstr ""
+"Feu servir la icona de la safata del sistema per a restablir-ho o sortir-ne."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
+"Inicieu el pont de vídeo a l'inici de sessió perquè les aplicacions X11 "
+"puguin compartir les finestres del Wayland"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

@@ -80,7 +80,8 @@ msgid "Reset Bridge"
 msgstr ""
 
 #: src/xwaylandvideobridge.cpp:145
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Quit"
 msgid "Quit"
 msgstr "Quitter"
 

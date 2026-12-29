@@ -1,22 +1,22 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the xwaylandvideobridge package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2023.
+# SPDX-FileCopyrightText: 2023, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2023-04-06 07:45+0300\n"
+"PO-Revision-Date: 2026-12-28 07:49+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -49,37 +49,37 @@ msgstr "Автор"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "Запустити без сповіщення"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "Оприлюднення екрана — Монітор"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "Оприлюднення екрана — Вікно"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "Оприлюднення екрана — Віртуальне"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "Оприлюднення екрана"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "Скинути місток"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
@@ -87,23 +87,24 @@ msgid "Quit"
 msgstr "Вийти"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Відеомісток Xwayland"
+msgstr "Запущено відеомісток Xwayland"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
-msgstr ""
+msgstr "Скористайтеся піктограмою лотка для скидання або виходу."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
+"Запускати відеомісток під час входу до системи, щоб програми X11 могли "
+"оприлюднювати вікна Wayland"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

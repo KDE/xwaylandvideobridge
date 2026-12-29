@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2023-04-07 05:05+0200\n"
+"PO-Revision-Date: 2026-12-28 07:01+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -49,37 +49,37 @@ msgstr "ავტორი"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "გაშვება გაფრთხილების გარეშე"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "ეკრანის გაზიარება - მონიტორი"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "ეკრანის გაზიარება - ფანჯარა"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "ეკრანის გაზიარება - ვირტუალური"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "ეკრანის გაზიარება"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "ხიდის ჩამოყრა"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
@@ -87,23 +87,24 @@ msgid "Quit"
 msgstr "გასვლა"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Xwayland-ის ვიდეოხიდი"
+msgstr "Xwayland-ის ვიდეოხიდი გაშვებულია"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
-msgstr ""
+msgstr "ჩამოსაყრელად ან გასასვლელად გამოიყენეთ ხატულა სისტემურ საათთან."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
+"ვიდეოხიდის გაშვება სისტემაში შესვლისას, რომ X11-ის აპლიკაციებს Wayland-ის "
+"ფანჯრების გაზიარება შეეძლოთ"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"
