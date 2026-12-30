@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the xwaylandvideobridge package.
 #
-# SPDX-FileCopyrightText: 2023, 2024 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2023-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2024-09-23 15:31+0300\n"
+"PO-Revision-Date: 2026-12-29 14:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 24.11.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -47,37 +47,37 @@ msgstr "Yazar"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "Bildirim göstermeden başlat"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "Ekran Paylaşımı — Monitör"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "Ekran Paylaşımı — Pencere"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "Ekran Paylaşımı — Sanal"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "Ekran Paylaşımı"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "Köprüyü Sıfırla"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
@@ -85,23 +85,24 @@ msgid "Quit"
 msgstr "Çık"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Xwayland Video Köprüsü"
+msgstr "Xwayland Video Köprüsü Çalışıyor"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
-msgstr ""
+msgstr "Sıfırlamak veya çıkmak için sistem tepsisi simgesini kullanın."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
+"X11 uygulamalarının Wayland pencerelerini paylaşabilmesi için video "
+"köprüsünü oturum açılışında başlatın"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

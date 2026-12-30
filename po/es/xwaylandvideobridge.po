@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: xwaylandvideobridge\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-16 10:29+0000\n"
-"PO-Revision-Date: 2026-12-28 01:21+0100\n"
+"PO-Revision-Date: 2026-12-28 17:03+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -51,66 +51,60 @@ msgstr "Autor"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Start without a notification"
-msgstr ""
+msgstr "Iniciar sin una notificación"
 
 #: src/xwaylandvideobridge.cpp:77
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Monitor"
-msgstr ""
+msgstr "Compartir pantalla - Monitor"
 
 #: src/xwaylandvideobridge.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Window"
-msgstr ""
+msgstr "Compartir pantalla - Ventana"
 
 #: src/xwaylandvideobridge.cpp:81
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share - Virtual"
-msgstr ""
+msgstr "Compartir pantalla - Virtual"
 
 #: src/xwaylandvideobridge.cpp:83
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Share"
-msgstr ""
+msgstr "Compartir pantalla"
 
 #: src/xwaylandvideobridge.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Bridge"
-msgstr ""
+msgstr "Reiniciar pasarela"
 
 #: src/xwaylandvideobridge.cpp:145
 #, kde-format
 msgid "Quit"
-msgstr ""
+msgstr "Salir"
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Pasarela de vídeo Xwayland"
+msgstr "La pasarela de vídeo Xwayland está ejecutándose"
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
 msgctxt "@info"
 msgid "Use the system tray icon to reset or quit it."
 msgstr ""
+"Use el icono de la bandeja del sistema para reiniciarla o salir de ella."
 
 #: src/xwaylandvideobridge.cpp:453
 #, kde-format
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Eloy Cuadra"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "ecuadra@eloihr.net"
+"Iniciar la pasarela de vídeo durante el inicio de sesión para que las "
+"aplicaciones X11 puedan compartir ventanas de Wayland."
