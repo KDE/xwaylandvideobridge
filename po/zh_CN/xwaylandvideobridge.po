@@ -14,9 +14,9 @@ msgstr ""
 "X-Crowdin-Project: kdeorg\n"
 "X-Crowdin-Project-ID: 269464\n"
 "X-Crowdin-Language: zh-CN\n"
-"X-Crowdin-File: /kf5-trunk/messages/xwaylandvideobridge/xwaylandvideobridge."
+"X-Crowdin-File: /kf6-trunk/messages/xwaylandvideobridge/xwaylandvideobridge."
 "pot\n"
-"X-Crowdin-File-ID: 42107\n"
+"X-Crowdin-File-ID: 60901\n"
 
 #: src/contentswindow.cpp:124
 #, kde-format
@@ -86,11 +86,10 @@ msgid "Quit"
 msgstr ""
 
 #: src/xwaylandvideobridge.cpp:161
-#, fuzzy, kde-format
-#| msgid "Xwayland Video Bridge"
+#, kde-format
 msgctxt "@title"
 msgid "Xwayland Video Bridge is running"
-msgstr "Xwayland 视频桥接程序"
+msgstr ""
 
 #: src/xwaylandvideobridge.cpp:162
 #, kde-format
@@ -103,11 +102,3 @@ msgstr ""
 msgctxt "@info"
 msgid "Start the video bridge on login so X11 apps can share Wayland windows"
 msgstr ""
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Tyson Tan"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "tds00@qq.com"
